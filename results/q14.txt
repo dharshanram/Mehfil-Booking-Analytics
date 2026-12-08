@@ -1,0 +1,11 @@
+ language  | total_bookings | total_tickets_sold 
+-----------+----------------+--------------------
+ Hindi     |          32620 |              89265
+ English   |          31291 |              85974
+ Kannada   |          15912 |              43597
+           |          12591 |              34572
+ Tamil     |          11922 |              32862
+ Malayalam |           7846 |              21523
+ Telugu    |           6744 |              18653
+(7 rows)
+

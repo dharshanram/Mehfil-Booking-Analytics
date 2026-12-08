@@ -1,0 +1,14 @@
+ event_id |        event_name        | category | total_tickets_sold 
+----------+--------------------------+----------+--------------------
+        4 | Pushpa 2                 | Movies   |              21523
+       16 | Sikandar                 | Movies   |              19410
+        1 | Vettaiyan                | Movies   |              18229
+       10 | Indian 2                 | Movies   |              17340
+       11 | Devara                   | Movies   |              16354
+       13 | Sky Force                | Movies   |              13095
+        9 | The Greatest of All Time | Movies   |              12869
+       21 | Jaat                     | Movies   |              11579
+       20 | Retro                    | Movies   |              11092
+       18 | Good Bad Ugly            | Movies   |              10892
+(10 rows)
+

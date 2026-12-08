@@ -1,0 +1,58 @@
+ venue_id |              venue_name              |   city    | total_bookings | total_revenue 
+----------+--------------------------------------+-----------+----------------+---------------
+       45 | Grand Ballroom Koregaon Park         | Pune      |           1617 |    9111625.00
+       37 | Hyderabad Trade Centre               | Hyderabad |           1181 |    8538935.00
+       40 | Grand Ballroom Park Street           | Kolkata   |           1450 |    8280815.00
+       47 | Ahmedabad Sports Complex             | Ahmedabad |           2027 |    7617515.00
+       24 | Grand Ballroom Saket                 | Delhi-NCR |           1204 |    6671250.00
+       23 | Noida Convention Hall                | Delhi-NCR |           1064 |    6264325.00
+        3 | Chennai Cultural Hall                | Chennai   |           3291 |    5618610.00
+       19 | Noida Convention Hall                | Delhi-NCR |            782 |    5058495.00
+       17 | Miraj Cinemas Noida                  | Delhi-NCR |           6994 |    5043153.00
+       39 | Ballygunge Performing Arts Centre    | Kolkata   |           3198 |    5011635.00
+       48 | Ahmedabad Trade Centre               | Ahmedabad |            845 |    4804380.00
+       43 | Town Hall Hinjewadi                  | Pune      |           3030 |    4723245.00
+       35 | Hyderabad Trade Centre               | Hyderabad |            865 |    4679945.00
+       38 | Kolkata Sports Complex               | Kolkata   |           1114 |    4296220.00
+       28 | Grand Ballroom Koramangala           | Bengaluru |            810 |    3949650.00
+        5 | Chennai Cricket Ground               | Chennai   |           1146 |    3926435.00
+        7 | Powai Indoor Stadium                 | Mumbai    |           1168 |    3653805.00
+       16 | Town Hall Saket                      | Delhi-NCR |           2007 |    3566535.00
+       11 | Cinepolis Thane                      | Mumbai    |           4855 |    3530540.00
+       13 | Mumbai Sports Complex                | Mumbai    |            857 |    3495535.00
+       33 | PVR Gachibowli                       | Hyderabad |           4884 |    3472808.50
+       31 | Grand Ballroom Whitefield            | Bengaluru |            814 |    3457555.00
+       51 | Jaipur Sports Complex                | Jaipur    |            854 |    3454475.00
+       27 | Miraj Cinemas Electronic City        | Bengaluru |           5029 |    3428911.50
+       30 | INOX Jayanagar                       | Bengaluru |           4655 |    3358343.50
+        6 | Cinepolis Lower Parel                | Mumbai    |           4490 |    3250091.00
+       50 | Jaipur Cultural Hall                 | Jaipur    |           1932 |    3195915.00
+       49 | C-Scheme Indoor Stadium              | Jaipur    |            798 |    2983020.00
+       20 | Cinepolis Gurugram                   | Delhi-NCR |           3959 |    2877357.50
+        4 | PVR Adyar                            | Chennai   |           3980 |    2737851.00
+       41 | Miraj Cinemas Howrah                 | Kolkata   |           3787 |    2734084.00
+        8 | PVR Powai                            | Mumbai    |           3738 |    2579248.00
+       12 | Mumbai Cricket Ground                | Mumbai    |            955 |    2550450.00
+       36 | PVR Secunderabad                     | Hyderabad |           3545 |    2508856.50
+       10 | Mumbai Cultural Hall                 | Mumbai    |           1568 |    2482385.00
+       34 | Banjara Hills Performing Arts Centre | Hyderabad |           1566 |    2375935.00
+        1 | Town Hall T Nagar                    | Chennai   |           1335 |    2273385.00
+       46 | INOX Maninagar                       | Ahmedabad |           2982 |    2249609.00
+       21 | Miraj Cinemas Rohini                 | Delhi-NCR |           2959 |    2155656.00
+       42 | PVR Hinjewadi                        | Pune      |           2931 |    1962785.50
+       18 | Delhi-NCR Sports Complex             | Delhi-NCR |            520 |    1766350.00
+       25 | PVR Koramangala                      | Bengaluru |           2282 |    1713693.50
+       15 | Cinepolis Thane                      | Mumbai    |           2268 |    1636958.00
+        2 | PVR Anna Nagar                       | Chennai   |           2225 |    1587516.00
+       26 | Bengaluru Cricket Ground             | Bengaluru |            596 |    1521680.00
+       14 | Cinepolis Malad                      | Mumbai    |           2114 |    1491920.50
+       29 | Cinepolis Electronic City            | Bengaluru |           1923 |    1361927.00
+       22 | Cinepolis Rohini                     | Delhi-NCR |           1895 |    1348917.50
+       44 | INOX Koregaon Park                   | Pune      |           1713 |    1284782.50
+        9 | Cinepolis Powai                      | Mumbai    |           1791 |    1212285.00
+       32 | Cinepolis Koramangala                | Bengaluru |           1755 |    1171574.50
+       53 | INOX Gomti Nagar                     | Lucknow   |           1601 |    1117471.00
+       52 | PVR Gomti Nagar                      | Lucknow   |           1058 |     743696.00
+       54 | PVR Hazratganj                       | Lucknow   |            919 |     647298.00
+(54 rows)
+

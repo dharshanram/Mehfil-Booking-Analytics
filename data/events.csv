@@ -1,0 +1,58 @@
+event_id,title,category,language,genre,duration_mins,release_or_start_date,critic_rating
+1,Vettaiyan,Movies,Hindi,Family,169,2024-08-30,3.7
+2,Amaran,Movies,Hindi,Thriller,107,2024-09-28,4.5
+3,Maharaja,Movies,Tamil,Thriller,171,2024-07-13,4.9
+4,Pushpa 2,Movies,Malayalam,Family,169,2024-02-21,3.8
+5,Kanguva,Movies,English,Romance,120,2024-07-09,NULL
+6,Singham Again,Movies,Hindi,Family,130,2025-08-15,4.0
+7,Bhool Bhulaiyaa 3,Movies,Telugu,Family,174,2024-09-24,4.3
+8,Stree 2,Movies,Hindi,Comedy,150,2025-04-13,4.4
+9,The Greatest of All Time,Movies,Hindi,Action,158,2025-07-04,3.2
+10,Indian 2,Movies,Tamil,Action,131,2025-07-10,4.0
+11,Devara,Movies,English,Family,167,2024-11-02,2.8
+12,Kalki 2898 AD,Movies,Hindi,Comedy,114,2024-06-08,4.0
+13,Sky Force,Movies,Kannada,Comedy,126,2025-06-01,4.8
+14,Chhaava,Movies,English,Action,111,2024-02-15,NULL
+15,Deva,Movies,English,Drama,133,2025-03-13,2.8
+16,Sikandar,Movies,Kannada,Drama,169,2025-07-19,NULL
+17,Vidaamuyarchi,Movies,Hindi,Action,139,2024-02-10,3.0
+18,Good Bad Ugly,Movies,Hindi,Family,113,2025-02-20,4.4
+19,Coolie,Movies,Hindi,Drama,122,2024-12-06,3.5
+20,Retro,Movies,Kannada,Family,131,2024-04-20,2.6
+21,Jaat,Movies,Telugu,Drama,125,2024-11-08,4.7
+22,Baaghi 4,Movies,Hindi,Action,124,2024-03-12,3.2
+23,The Big Fat City,Plays,Tamil,Family,133,2024-01-29,NULL
+24,Gustakh Ishq,Plays,English,Drama,106,2025-03-20,4.5
+25,Piya Behrupiya,Plays,English,Family,97,2024-09-17,NULL
+26,Detective 9¾,Plays,English,Drama,149,2025-11-17,3.6
+27,Hamlet — The Clown Prince,Plays,Tamil,Comedy,132,2024-11-03,4.2
+28,Adhe Adhure,Plays,English,Comedy,125,2025-11-11,4.2
+29,Crazy Thieves in Palavakkam,Plays,Hindi,Family,109,2024-01-01,3.0
+30,Bombay Talkies Live,Plays,Tamil,Family,119,2024-08-06,4.5
+31,IPL — Mumbai Indians vs CSK,Sports,,Badminton,185,2025-09-26,4.5
+32,ISL — Bengaluru FC vs Mohun Bagan,Sports,,Badminton,223,2024-01-26,NULL
+33,Pro Kabaddi League Final,Sports,,Athletics,173,2024-07-18,3.5
+34,TNPL T20 Final,Sports,,Football,208,2024-04-19,3.0
+35,ATP Chennai Open,Sports,,Cricket,237,2025-04-12,NULL
+36,India vs Australia — Test Day 3,Sports,,Badminton,196,2025-03-29,4.3
+37,Delhi Half Marathon 2026,Sports,,Athletics,140,2025-05-01,4.4
+38,National Badminton Championship,Sports,,Athletics,150,2024-03-20,3.1
+39,Ranji Trophy Quarterfinal,Sports,,Kabaddi,137,2025-01-27,4.3
+40,Arijit Singh Live in Concert,Events,Hindi,Comedy,149,2024-03-04,3.6
+41,Diljit Dosanjh — Dil-Luminati Tour,Events,,Festival,187,2025-01-24,4.9
+42,AR Rahman Symphony Night,Events,English,Comedy,184,2025-09-09,3.7
+43,Sunburn Festival,Events,English,Comedy,133,2025-11-26,4.3
+44,Standup Tamizha Live,Events,English,Music,140,2025-07-31,2.7
+45,Zakir Khan — Comedy Special,Events,English,Music,123,2024-12-01,3.3
+46,NH7 Weekender,Events,English,Comedy,100,2024-01-20,2.6
+47,Carnatic Music Festival,Events,English,Music,95,2024-02-01,3.0
+48,Coldplay India Tour,Events,Hindi,Festival,150,2024-04-27,3.0
+49,Kacheri Season Special,Events,,Comedy,167,2024-04-27,2.9
+50,Pottery Workshop,Activities,English,Workshop,133,2025-11-24,3.4
+51,Bharatanatyam Masterclass,Activities,Hindi,Workshop,91,2024-04-14,3.3
+52,Stand-up Comedy Open Mic,Activities,Hindi,Workshop,107,2024-03-11,3.4
+53,Wine Tasting Evening,Activities,English,Experience,174,2025-04-15,3.6
+54,Photography Walk,Activities,English,Experience,135,2024-10-01,3.1
+55,Kids Art & Craft Camp,Activities,Hindi,Experience,132,2025-09-16,3.3
+56,Escape Room Challenge,Activities,English,Experience,162,2024-09-21,4.7
+57,Regional Cooking Class,Activities,English,Workshop,90,2025-02-20,4.4

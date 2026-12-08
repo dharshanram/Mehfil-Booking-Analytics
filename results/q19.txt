@@ -1,0 +1,6 @@
+   customer_type   | total_customers | customer_percentage 
+-------------------+-----------------+---------------------
+ Repeat Customer   |           23755 |               95.79
+ One-time Customer |            1045 |                4.21
+(2 rows)
+

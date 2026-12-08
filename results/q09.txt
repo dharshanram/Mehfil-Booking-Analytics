@@ -1,0 +1,10 @@
+ payment_mode | total_bookings | total_revenue 
+--------------+----------------+---------------
+ Upi          |          51259 |   79278980.00
+ Wallet       |          16753 |   25896683.00
+ Debit Card   |          16816 |   25791424.00
+ Net Banking  |          16929 |   25727250.50
+ Credit Card  |          16882 |   25324285.00
+ Unknown      |            287 |     518817.00
+(6 rows)
+

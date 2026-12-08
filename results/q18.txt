@@ -1,0 +1,14 @@
+ show_id |        event_name        |      venue_name      | show_date  | capacity | seats_booked | occupancy_percentage 
+---------+--------------------------+----------------------+------------+----------+--------------+----------------------
+    1277 | Kalki 2898 AD            | PVR Adyar            | 2024-06-11 |       80 |          186 |               232.50
+    1345 | Sky Force                | INOX Maninagar       | 2025-06-04 |       85 |          195 |               229.41
+     861 | The Greatest of All Time | INOX Maninagar       | 2025-07-11 |       86 |          197 |               229.07
+     410 | Pushpa 2                 | INOX Maninagar       | 2024-02-22 |      110 |          248 |               225.45
+    1339 | Sky Force                | INOX Maninagar       | 2025-06-01 |       87 |          196 |               225.29
+     642 | Singham Again            | INOX Koregaon Park   | 2025-08-17 |       87 |          188 |               216.09
+    1348 | Sky Force                | Miraj Cinemas Howrah | 2025-06-01 |       87 |          175 |               201.15
+     422 | Pushpa 2                 | INOX Maninagar       | 2024-03-03 |      111 |          222 |               200.00
+     605 | Kanguva                  | PVR Hinjewadi        | 2024-07-15 |       88 |          173 |               196.59
+     421 | Pushpa 2                 | INOX Maninagar       | 2024-03-03 |      113 |          221 |               195.58
+(10 rows)
+

@@ -1,0 +1,8 @@
+    venue_type     | total_bookings | total_seats_booked | total_revenue 
+-------------------+----------------+--------------------+---------------
+ Convention Centre |          10632 |              29252 |   60816975.00
+ Cinema            |          80332 |             220470 |   57207334.50
+ Stadium/Ground    |          10035 |              27521 |   35265485.00
+ Auditorium        |          17927 |              49203 |   29247645.00
+(4 rows)
+

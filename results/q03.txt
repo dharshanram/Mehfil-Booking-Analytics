@@ -1,0 +1,9 @@
+   city    | total_revenue 
+-----------+---------------
+ Delhi-NCR |   34752039.00
+ Mumbai    |   25883217.50
+ Hyderabad |   21576480.00
+ Kolkata   |   20322754.00
+ Bengaluru |   19963335.00
+(5 rows)
+

@@ -1,0 +1,9 @@
+  category  | total_bookings | average_booking_value 
+------------+----------------+-----------------------
+ Events     |          10632 |               5720.18
+ Sports     |          10035 |               3514.25
+ Activities |          11763 |               1885.24
+ Plays      |           6164 |               1147.24
+ Movies     |          80332 |                712.14
+(5 rows)
+

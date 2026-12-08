@@ -1,0 +1,8 @@
+ membership_tier | total_customers 
+-----------------+-----------------
+ Non-Member      |           12511
+ Platinum        |            4206
+ Gold            |            4156
+ Silver          |            4127
+(4 rows)
+

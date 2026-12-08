@@ -1,0 +1,9 @@
+  category  | total_bookings 
+------------+----------------
+ Movies     |          80332
+ Activities |          11763
+ Events     |          10632
+ Sports     |          10035
+ Plays      |           6164
+(5 rows)
+

@@ -1,0 +1,9 @@
+  category  | total_bookings | total_revenue 
+------------+----------------+---------------
+ Events     |          10632 |   60816975.00
+ Movies     |          80332 |   57207334.50
+ Sports     |          10035 |   35265485.00
+ Activities |          11763 |   22176050.00
+ Plays      |           6164 |    7071595.00
+(5 rows)
+
