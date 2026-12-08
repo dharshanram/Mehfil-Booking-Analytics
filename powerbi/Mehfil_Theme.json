@@ -1,0 +1,26 @@
+{
+  "name": "Mehfil",
+  "dataColors": ["#2A78D6", "#EB6834", "#1BAF7A", "#EDA100", "#E87BA4", "#6F7F91", "#8E5BD3", "#17A2B8"],
+  "background": "#FFFFFF",
+  "foreground": "#0B0B0B",
+  "tableAccent": "#F2B01E",
+  "good": "#1BAF7A",
+  "neutral": "#EDA100",
+  "bad": "#D03B3B",
+  "minimum": "#EAF1FB",
+  "center": "#8DB6EA",
+  "maximum": "#2A78D6",
+  "textClasses": {
+    "callout": {"fontSize": 28, "fontFace": "Segoe UI Semibold", "color": "#0B0B0B"},
+    "title": {"fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#0B0B0B"},
+    "label": {"fontSize": 9, "fontFace": "Segoe UI", "color": "#52514E"}
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "border": [{"show": true, "color": {"solid": {"color": "#DCDBD5"}}, "radius": 8}],
+        "background": [{"show": true, "color": {"solid": {"color": "#FFFFFF"}}, "transparency": 0}]
+      }
+    }
+  }
+}
